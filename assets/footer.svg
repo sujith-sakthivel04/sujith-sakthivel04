@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="End of transmission">
+<title>End of transmission</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="200" rx="18"/></clipPath></defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif}
+.flow{stroke-dasharray:8 14;animation:flow 1.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-44}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#r)"><rect width="1200" height="200" fill="#05070f"/><path d="M0 80q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0V200H0Z" fill="#22d3ee" fill-opacity="0.25"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/></path><path d="M0 100q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0V200H0Z" fill="#8b5cf6" fill-opacity="0.3"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="13s" repeatCount="indefinite"/></path><path d="M0 115q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0q150 -45 300 0t300 0V200H0Z" fill="#f472b6" fill-opacity="0.2"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="17s" repeatCount="indefinite"/></path><text x="600" y="52" class="m" font-size="24" fill="#e6f1ff" text-anchor="middle">&lt; end_of_transmission /&gt;</text><text x="600" y="172" class="m" font-size="17" fill="#e6f1ff" text-anchor="middle" letter-spacing="4">DESIGNED IN THE DARK  ·  BUILT THROUGH CURIOSITY</text></g>
+<rect x="1" y="1" width="1198" height="198" rx="17" fill="none" stroke="#1e293b" stroke-width="2"/>
+</svg>

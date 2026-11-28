@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="02 Featured Builds">
+<title>02 Featured Builds</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="84" rx="18"/></clipPath></defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif}
+.flow{stroke-dasharray:8 14;animation:flow 1.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-44}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#r)"><rect width="1200" height="84" fill="#05070f"/><text x="24" y="52" class="m" font-size="26" fill="#22d3ee" >[02]</text><text x="112" y="53" class="m" font-size="32" fill="#e6f1ff" font-weight="700" letter-spacing="6">FEATURED BUILDS</text><path d="M532 42H1176" stroke="#1e293b" stroke-width="2"/><path class="flow" d="M532 42H1176" stroke="url(#sg)" stroke-width="3"/><linearGradient id="sg" gradientUnits="userSpaceOnUse" x1="532" x2="1176"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient><circle cy="42" r="5" fill="#e6f1ff"><animate attributeName="cx" values="532;1176" dur="3s" repeatCount="indefinite"/></circle></g>
+<rect x="1" y="1" width="1198" height="82" rx="17" fill="none" stroke="#1e293b" stroke-width="2"/>
+</svg>

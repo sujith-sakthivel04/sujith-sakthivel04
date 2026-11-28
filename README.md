@@ -1,67 +1,92 @@
-<!-- Minimal editorial profile. Artwork is stored locally in assets/. -->
-<p align="center">
-  <img src="./assets/hero.png" alt="Sujith Sakthivel — AI, Machine Learning and Full-Stack Engineering" width="100%" />
-</p>
+<!-- Neon profile. All artwork lives in assets/. Stats refresh via .github/workflows/telemetry.yml -->
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Sujith Sakthivel: AI, Machine Learning and Full-Stack Engineering" /></p>
 
 <p align="center">
-  <strong>Building useful software, from models to production-minded systems.</strong>
+  <a href="https://www.linkedin.com/in/sujith-s-96508b290"><img src="./assets/btn-linkedin.svg" width="30%" alt="LinkedIn" /></a>
+  <a href="https://github.com/sujith-sakthivel04?tab=repositories"><img src="./assets/btn-repos.svg" width="30%" alt="All repositories" /></a>
 </p>
+
+<img src="./assets/h-about.svg" width="100%" alt="01 Identity" />
+
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="B.Tech AI and Data Science, 2023 to 2027. Builds applied AI tools, web platforms and developer utilities. Open to SDE, backend and AI/ML internships and entry roles." /></p>
+
+I'm **Sujith Sakthivel**, a developer working across **AI/ML**, **full-stack applications** and **data-intensive systems**. I like solving real problems end to end: shaping the model, building the APIs and making the interface useful.
+
+<img src="./assets/h-projects.svg" width="100%" alt="02 Featured builds" />
+
+<a href="https://github.com/sujith-sakthivel04/brain-tumor-mri-detection"><img src="./assets/p-mri.svg" width="100%" alt="Brain Tumor MRI Detection: decision-support prototype, not a validated medical device" /></a>
+<details>
+<summary><b>⟐ Deep scan: MRI system</b></summary>
+
+- Multi-stage deep learning pipeline with a heuristic fallback
+- Grad-CAM explainability with spatial masking
+- LLM-assisted reporting grounded in model output, with PDF generation
+- Clinician workspace, batch scanning, triage queue and admin portal
+- **Prototype only. Not a validated medical device.**
+
+</details>
+<br/>
+
+<a href="https://github.com/sujith-sakthivel04/nl-to-db-query"><img src="./assets/p-db.svg" width="100%" alt="Natural Language to Database Query for MySQL and MongoDB" /></a>
+<details>
+<summary><b>⟐ Deep scan: query platform</b></summary>
+
+```mermaid
+flowchart LR
+    Q([Plain English]) --> API[Flask API] --> G{JWT + RBAC} --> T[LLM or rule-based fallback]
+    T --> S[(MySQL)]
+    T --> M[(MongoDB)]
+    API --> L[[Audit log]]
+```
+
+</details>
+<br/>
+
+<a href="https://github.com/sujith-sakthivel04/ghost-data-audit-agent"><img src="./assets/p-audit.svg" width="100%" alt="Ghost Data Audit Agent: local-first deletion evidence analysis" /></a>
+<details>
+<summary><b>⟐ Deep scan: audit engine</b></summary>
+
+- Reconstructs each resource's state as of a strict audit cutoff
+- Keeps evidence provenance and orders remediation steps consistently
+- CLI, API and dashboard; evidence processing makes no hosted-model or network calls
+- Docker Compose with loopback-only ingress and non-root containers
+- Portfolio prototype, not certified
+
+</details>
+<br/>
+
+<a href="https://github.com/sujith-sakthivel04/skill-gap-analyzer"><img src="./assets/p-skill.svg" width="100%" alt="Skill Gap Analyzer: NLP resume analysis and learning roadmap" /></a>
+<details>
+<summary><b>⟐ Deep scan: skill engine</b></summary>
+
+- spaCy-based skill extraction with semantic similarity
+- Context checks so a listed keyword is not enough on its own
+- Dependency-aware roadmap toward data science roles
+
+</details>
+
+<img src="./assets/h-pipeline.svg" width="100%" alt="03 How I build" />
+
+<p align="center"><img src="./assets/pipeline.svg" width="100%" alt="Data, model, API, interface, observe" /></p>
+
+<img src="./assets/h-stack.svg" width="100%" alt="04 Tech arsenal" />
+
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Python, Java, SQL, TypeScript, React, FastAPI, Flask, Tailwind, PyTorch, spaCy, MySQL, MongoDB, PostgreSQL, Docker, Nginx" /></p>
+
+<img src="./assets/h-telemetry.svg" width="100%" alt="05 Live telemetry" />
+
+<p align="center"><img src="./assets/generated/stats.svg" width="100%" alt="GitHub activity and language statistics" /></p>
+<p align="center"><img src="./assets/generated/skyline.svg" width="100%" alt="3D contribution skyline" /></p>
+<p align="center"><img src="./assets/generated/snake.svg" width="100%" alt="Snake animation eating the contribution graph" /></p>
+
+<img src="./assets/h-connect.svg" width="100%" alt="06 Open a channel" />
 
 <p align="center">
-  <a href="https://github.com/sujith-sakthivel04?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/EXPLORE%20PROJECTS-111318?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sujith-sakthivel04?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/sujith-sakthivel04?style=for-the-badge&color=33363c&labelColor=15171b&logo=github&logoColor=white&label=FOLLOWERS"></a>
+  <b>Building something with AI, data or backend systems? Let's talk.</b>
 </p>
-
----
-
-### 01 — About
-
-I'm **Sujith Sakthivel**, a developer working across **AI/ML**, **full-stack applications**, and **data-intensive systems**. I like solving real problems end to end: shaping the model, building the APIs, and making the interface useful.
-
-- **I build:** applied AI tools, web platforms, developer utilities.
-- **I care about:** explainability, thoughtful interfaces, system design, and reliable behavior.
-- **I'm exploring:** computer vision, natural-language data interfaces, and intelligent infrastructure.
-
-### 02 — Featured engineering
-
-<a href="https://github.com/sujith-sakthivel04/brain-tumor-mri-detection"><img src="./assets/mri.png" width="100%" alt="Brain Tumor MRI Detection — AI-powered MRI analysis project" /></a>
-
-> An MRI analysis and clinical decision-support **prototype** combining model inference with explainability and a full-stack application. Not a validated medical device.
->
-> **[Explore source →](https://github.com/sujith-sakthivel04/brain-tumor-mri-detection)**
-
-<a href="https://github.com/sujith-sakthivel04/nl-to-db-query"><img src="./assets/db.png" width="100%" alt="Natural Language to Database Query — SQL and MongoDB interface" /></a>
-
-> A multi-tenant platform for interacting with MySQL and MongoDB through natural language, with authentication, access controls, and audit logging.
->
-> **[Explore source →](https://github.com/sujith-sakthivel04/nl-to-db-query)**
-
-<a href="https://github.com/sujith-sakthivel04/ghost-data-audit-agent"><img src="./assets/audit.png" width="100%" alt="Ghost Data Audit Agent — local-first deletion evidence analysis" /></a>
-
-> A local-first application that reconstructs deletion state from supplied records and evidence using a deterministic, explainable audit engine.
->
-> **[Explore source →](https://github.com/sujith-sakthivel04/ghost-data-audit-agent)**
-
-**Also in the lab:** [Skill Gap Analyzer](https://github.com/sujith-sakthivel04/skill-gap-analyzer) · [Other repositories](https://github.com/sujith-sakthivel04?tab=repositories)
-
-### 03 — Technology
-
-**Languages & interfaces**
-
-![Python](https://img.shields.io/badge/Python-1b1d21?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1b1d21?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1b1d21?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1b1d21?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frameworks & data**
-
-![React](https://img.shields.io/badge/React-1b1d21?style=flat-square&logo=react&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1b1d21?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1b1d21?style=flat-square&logo=flask&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-1b1d21?style=flat-square&logo=pytorch&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1b1d21?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1b1d21?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1b1d21?style=flat-square&logo=docker&logoColor=white)
-
-### 04 — Open source & activity
-
 <p align="center">
-  <a href="https://github.com/sujith-sakthivel04?tab=contributions"><img src="https://ghchart.rshah.org/8e939d/sujith-sakthivel04" alt="GitHub contribution chart for Sujith Sakthivel" width="100%" /></a>
+  <a href="https://www.linkedin.com/in/sujith-s-96508b290"><img src="./assets/btn-linkedin.svg" width="30%" alt="LinkedIn" /></a>
+  <a href="https://github.com/sujith-sakthivel04?tab=repositories"><img src="./assets/btn-repos.svg" width="30%" alt="All repositories" /></a>
 </p>
 
-*The live contribution image is provided by an external service; GitHub's own contribution calendar is available on [my profile](https://github.com/sujith-sakthivel04).*
-
----
-
-<p align="center"><sub>Designed for clarity. Built through curiosity. · <a href="https://github.com/sujith-sakthivel04">sujith-sakthivel04</a></sub></p>
+<img src="./assets/footer.svg" width="100%" alt="End of transmission" />

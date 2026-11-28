@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80" role="img" aria-label="All Repositories">
+<title>All Repositories</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<clipPath id="r"><rect width="360" height="80" rx="18"/></clipPath></defs>
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif}
+.flow{stroke-dasharray:8 14;animation:flow 1.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-44}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#r)"><rect x="6" y="6" width="348" height="68" rx="12" fill="#0a0f1e" stroke="#8b5cf6" stroke-width="2"/><rect x="6" y="6" width="348" height="68" rx="12" fill="none" stroke="#e6f1ff" stroke-width="3" stroke-dasharray="80 752"><animate attributeName="stroke-dashoffset" from="832" to="0" dur="3s" repeatCount="indefinite"/></rect><text x="180" y="48" class="m" font-size="22" fill="#e6f1ff" text-anchor="middle" font-weight="700" letter-spacing="2">ALL REPOSITORIES  ↗</text></g>
+
+</svg>
